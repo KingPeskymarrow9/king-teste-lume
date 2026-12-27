@@ -41,6 +41,17 @@ button{cursor:pointer;border:0}
 .indique h2{color:#171100}.indique p{max-width:680px;margin:auto;font-size:1.08rem}
 footer{border-top:1px solid #222;padding:34px 0 44px;text-align:center;color:#999;font-size:.92rem}
 footer b{color:#f5c542;letter-spacing:.14em}
+
+/* Cinema: Spielberg angulo heroi + Bruckheimer money shot dourado + Deakins luz unica */
+.hero{animation:dollyHero 14s ease-out both}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 62% 46% at 50% 24%,rgba(255,214,92,.34),rgba(255,214,92,0) 62%),linear-gradient(90deg,rgba(0,0,0,.88),transparent 24%,transparent 76%,rgba(0,0,0,.88)),radial-gradient(ellipse at center,transparent 52%,rgba(0,0,0,.72) 100%)}
+.hero-in{z-index:1}
+h1{position:relative;overflow:hidden}
+h1:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.55) 50%,transparent 62%);transform:translateX(-130%);animation:moneyShot 4.8s ease-in-out 1s infinite}
+@keyframes dollyHero{from{background-size:auto 196%}to{background-size:auto 178%}}
+@keyframes moneyShot{0%,55%{transform:translateX(-130%)}82%,100%{transform:translateX(130%)}}
+@media(max-width:560px){@keyframes dollyHero{from{background-size:auto 182%}to{background-size:auto 165%}}}
+@media(prefers-reduced-motion:reduce){.hero,h1:after{animation:none}}
 @media(max-width:560px){.hero{background-size:auto 165%}.hero-in{margin-top:30vh;padding:28px 18px 24px}.btn{width:100%}}
 </style></head><body>
 
