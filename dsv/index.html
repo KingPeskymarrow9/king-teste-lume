@@ -53,9 +53,47 @@ h1:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,
 @media(max-width:560px){@keyframes dollyHero{from{background-size:auto 182%}to{background-size:auto 165%}}}
 @media(prefers-reduced-motion:reduce){.hero,h1:after{animation:none}}
 @media(max-width:560px){.hero{background-size:auto 165%}.hero-in{margin-top:30vh;padding:28px 18px 24px}.btn{width:100%}}
-</style></head><body>
 
-<header class="hero"><div class="wrap hero-in">
+/* ===== VIDA CINEMA: luz, cor, emocao ===== */
+body{background:
+ radial-gradient(1100px 620px at 85% -5%,rgba(255,170,0,.28),transparent 60%),
+ radial-gradient(900px 560px at 8% 32%,rgba(255,214,92,.16),transparent 62%),
+ radial-gradient(1000px 700px at 92% 68%,rgba(214,120,0,.20),transparent 60%),
+ radial-gradient(800px 520px at 15% 92%,rgba(255,190,40,.14),transparent 60%),
+ linear-gradient(180deg,#120b02,#050505 22%,#0d0700 48%,#050505 72%,#140c02);background-attachment:fixed}
+#sparks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;opacity:.9}
+.hero{overflow:hidden}
+.hero .rays{position:absolute;inset:-30% -10%;pointer-events:none;z-index:0;background:conic-gradient(from 180deg at 50% 18%,transparent 0deg,rgba(255,205,70,.20) 7deg,transparent 14deg,transparent 28deg,rgba(255,180,30,.16) 35deg,transparent 42deg,transparent 58deg,rgba(255,225,130,.18) 65deg,transparent 72deg,transparent 88deg,rgba(255,190,40,.15) 95deg,transparent 102deg,transparent 118deg,rgba(255,210,90,.18) 125deg,transparent 132deg,transparent 148deg,rgba(255,175,25,.14) 155deg,transparent 162deg,transparent 360deg);mix-blend-mode:screen;animation:rays 22s linear infinite;transform-origin:50% 18%}
+@keyframes rays{to{transform:rotate(6deg) scale(1.05)}}
+.hero-in{background:linear-gradient(180deg,rgba(38,24,2,.86),rgba(5,3,0,.90));box-shadow:0 30px 90px rgba(0,0,0,.9),0 0 70px rgba(245,185,33,.35),inset 0 1px 0 rgba(255,235,170,.5),inset 0 0 60px rgba(245,185,33,.10)}
+h1{background:linear-gradient(180deg,#fff8d6 0%,#ffe98a 28%,#ffc61a 52%,#b97a00 74%,#ffe27a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 0 rgba(90,55,0,.9)) drop-shadow(0 12px 30px rgba(0,0,0,.9)) drop-shadow(0 0 34px rgba(245,197,66,.55))}
+.price b{background:linear-gradient(180deg,#fff6c9,#ffd84d 45%,#c98a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 rgba(90,55,0,.9)) drop-shadow(0 8px 22px #000)}
+.btn.gold{background:linear-gradient(180deg,#fff3b0,#ffd84d 38%,#f5a800 78%,#d98a00);box-shadow:0 10px 38px rgba(245,168,0,.55),inset 0 1px 0 #fffbe0;transition:transform .2s,box-shadow .2s}
+.btn.gold:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 16px 48px rgba(245,168,0,.75),inset 0 1px 0 #fff}
+.btn.ghost{background:rgba(30,18,0,.55);box-shadow:0 0 24px rgba(245,197,66,.22),inset 0 0 18px rgba(245,197,66,.10)}
+.badges span{background:linear-gradient(180deg,rgba(80,52,0,.75),rgba(10,6,0,.8));box-shadow:0 0 16px rgba(245,185,33,.25)}
+section{position:relative;padding:84px 0}
+section:before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:min(920px,86%);height:2px;background:linear-gradient(90deg,transparent,#f5c542,#fff0b0,#f5c542,transparent);box-shadow:0 0 22px rgba(245,197,66,.8)}
+section[style]{background:linear-gradient(180deg,rgba(46,29,2,.55),rgba(8,5,0,.72) 45%,rgba(46,29,2,.45))!important}
+h2{text-shadow:0 4px 24px rgba(0,0,0,.9),0 0 34px rgba(245,185,33,.28)}
+h2 em{background:linear-gradient(180deg,#fff3b0,#ffc61a 55%,#c98a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#f3e9cf;font-size:1.08rem}
+.card{background:linear-gradient(160deg,rgba(92,58,4,.88),rgba(24,15,2,.94) 46%,rgba(8,5,0,.97));border:1px solid rgba(245,197,66,.45);box-shadow:0 18px 46px rgba(0,0,0,.65),0 0 28px rgba(245,168,0,.16),inset 0 1px 0 rgba(255,240,180,.35);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 26px 58px rgba(0,0,0,.75),0 0 44px rgba(245,168,0,.38),inset 0 1px 0 rgba(255,240,180,.5)}
+.card p{color:#efe3c2}.card h3{color:#fff8e2}
+.num,.plan .v{background:linear-gradient(180deg,#fff6c9,#ffc61a 55%,#c98a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 16px rgba(245,185,33,.45))}
+.step{background:linear-gradient(165deg,#fffbe9,#ffe9a8 55%,#f7cf6b);box-shadow:0 18px 44px rgba(0,0,0,.6),0 0 30px rgba(245,185,33,.28)}
+.plan{background:linear-gradient(165deg,rgba(74,46,3,.9),rgba(12,8,0,.97));border-color:rgba(245,197,66,.4);box-shadow:0 18px 46px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,240,180,.3)}
+.plan.hot{background:linear-gradient(165deg,#7a4d00,#2a1a00 52%,#0d0800);box-shadow:0 22px 60px rgba(0,0,0,.75),0 0 58px rgba(245,168,0,.5),inset 0 1px 0 rgba(255,244,190,.6)}
+.tag{background:linear-gradient(180deg,#fff0b0,#f5b921);box-shadow:0 0 18px rgba(245,185,33,.55)}
+.pix{background:linear-gradient(165deg,rgba(84,52,3,.92),rgba(10,6,0,.97));border-color:rgba(245,197,66,.55);box-shadow:0 22px 56px rgba(0,0,0,.7),0 0 42px rgba(245,168,0,.3)}
+.pix code{background:rgba(0,0,0,.82);box-shadow:inset 0 0 24px rgba(245,185,33,.18),0 0 18px rgba(245,185,33,.18)}
+.indique{background:radial-gradient(700px 340px at 50% -10%,#fff6c9,transparent 60%),linear-gradient(135deg,#ffd84d,#f5a800 48%,#b97a00);box-shadow:0 28px 70px rgba(0,0,0,.7),0 0 64px rgba(245,168,0,.55)}
+footer{background:radial-gradient(800px 300px at 50% 0%,rgba(245,168,0,.22),transparent 65%),linear-gradient(180deg,rgba(20,12,0,.6),#050505)}
+@media(prefers-reduced-motion:reduce){.hero .rays{animation:none}#sparks{display:none}}
+</style></head><body><canvas id="sparks" aria-hidden="true"></canvas>
+
+<header class="hero"><div class="rays" aria-hidden="true"></div><div class="wrap hero-in">
 <p class="eyebrow">Powered by King Studio IA</p>
 <h1>DSV PRO</h1>
 <p class="sub"><strong>Autue sem erro.</strong> CTB, MBFT e Resoluções do CONTRAN na palma da mão — em qualquer lugar, dia e horário, <strong>mesmo sem internet</strong>.</p>
@@ -126,4 +164,9 @@ h1:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,
 <p>© 2026 King Studio IA — Grupo King. Todos os direitos reservados.</p>
 <p style="margin-top:8px;font-size:.85rem">Produto independente, sem vínculo com órgão público. Consulte sempre a legislação vigente nas fontes oficiais.</p>
 </div></footer>
-</body></html>
+<script>
+(function(){var c=document.getElementById('sparks');if(!c||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var x=c.getContext('2d'),W,H,P=[],N=window.innerWidth<640?55:95;
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
+for(var i=0;i<N;i++)P.push({x:Math.random(),y:Math.random(),r:.8+Math.random()*2.4,s:.00025+Math.random()*.0009,ph:Math.random()*6.28,drift:(Math.random()-.5)*.00035});
+(function loop(t){x.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var p=P[i];p.y-=p.s;p.x+=p.drift+Math.sin(t/1400+p.ph)*.00018;if(p.y<-.02){p.y=1.02;p.x=Math.random()}if(p.x<-.02)p.x=1.02;if(p.x>1.02)p.x=-.02;var a=.35+.65*Math.abs(Math.sin(t/900+p.ph));var g=x.createRadialGradient(p.x*W,p.y*H,0,p.x*W,p.y*H,p.r*5);g.addColorStop(0,'rgba(255,240,180,'+a+')');g.addColorStop(.35,'rgba(245,185,33,'+(a*.75)+')');g.addColorStop(1,'rgba(245,168,0,0)');x.fillStyle=g;x.beginPath();x.arc(p.x*W,p.y*H,p.r*5,0,6.283);x.fill()}requestAnimationFrame(loop)})(0)})();
+</script></body></html>
