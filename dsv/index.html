@@ -1,8 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DSV PRO — Autue sem erro | King Studio IA</title>
-<meta name="description" content="416 fichas MBFT, 130 placas oficiais, 100% offline. CTB, MBFT e Resoluções do CONTRAN na palma da mão. 7 dias grátis.">
+<title>Prévia beta — DSV PRO — Autue sem erro | King Studio IA</title>
+<meta name="description" content="DSV PRO é uma ferramenta de consulta para agentes de trânsito: CTB, 414 fichas MBFT, 213 placas e recursos de campo em uma experiência rápida, organizada e com conteúdo offline.">
+<meta name="theme-color" content="#08111f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DSV PRO — Ferramenta de campo para agentes de trânsito">
+<meta property="og:description" content="CTB, MBFT, placas e ferramentas de consulta em um só aplicativo. Funciona offline.">
 <style>
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#050505;color:#fff;line-height:1.55}
@@ -91,28 +95,269 @@ h2 em{background:linear-gradient(180deg,#fff3b0,#ffc61a 55%,#c98a00);-webkit-bac
 .indique{background:radial-gradient(700px 340px at 50% -10%,#fff6c9,transparent 60%),linear-gradient(135deg,#ffd84d,#f5a800 48%,#b97a00);box-shadow:0 28px 70px rgba(0,0,0,.7),0 0 64px rgba(245,168,0,.55)}
 footer{background:radial-gradient(800px 300px at 50% 0%,rgba(245,168,0,.22),transparent 65%),linear-gradient(180deg,rgba(20,12,0,.6),#050505)}
 @media(prefers-reduced-motion:reduce){.hero .rays{animation:none}#sparks{display:none}}
-</style></head><body><canvas id="sparks" aria-hidden="true"></canvas>
+.plan .btn{display:block;margin-top:20px;padding:16px 18px;font-size:1.02rem}
+.plan .btn.ghost:hover{background:rgba(245,197,66,.16)}
+.auto h3{font-size:1.35rem;color:#ffe27a}
+.auto p{color:#efe3c2;margin-top:10px}
+.auto .cta{margin-top:22px}
+.auto .suporte{margin-top:20px;font-size:.96rem;color:#cfc9ba}
+.auto .suporte a{color:#ffe27a;font-weight:800}
 
-<header class="hero"><div class="rays" aria-hidden="true"></div><div class="wrap hero-in">
+/* DSV PRO — redesign comercial responsivo */
+:root{--navy:#08111f;--navy2:#0d1b2d;--panel:#111f32;--gold:#f2bd4b;--gold2:#ffdc8b;--muted:#aebdd0;--line:rgba(191,211,235,.14);--cyan:#7dd3fc}
+html{scroll-padding-top:88px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--navy);color:#f4f7fb;line-height:1.65;background-image:radial-gradient(900px 500px at 85% 0%,rgba(34,91,137,.22),transparent 60%),linear-gradient(180deg,#08111f,#0a1422 52%,#07101c);background-attachment:fixed}
+#sparks{opacity:.12;z-index:0}
+.topbar{height:76px;position:sticky;top:0;z-index:20;background:rgba(5,13,24,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.topbar-in{height:100%;max-width:1160px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:.04em;line-height:1.05}.brand-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:linear-gradient(145deg,#ffe2a0,#d99525);color:#172235;font-size:1.4rem;box-shadow:0 5px 22px #e2a43b33}.brand b{color:var(--gold)}.brand small{display:block;color:#8da2ba;font-size:.58rem;letter-spacing:.2em;margin-top:5px}
+.navlinks{display:flex;gap:28px}.navlinks a{color:#b8c6d8;text-decoration:none;font-size:.91rem;font-weight:650}.navlinks a:hover{color:#fff}
+.nav-cta{padding:10px 17px;border:1px solid #e9b84f88;border-radius:999px;color:#ffdc8b;text-decoration:none;font-weight:800;font-size:.88rem}.nav-cta span{margin-left:8px}
+.hero{min-height:690px;min-height:min(820px,calc(100svh - 76px));align-items:center;background-position:center 38%;background-size:cover;animation:none}
+.hero:before{background:linear-gradient(90deg,rgba(4,12,22,.94),rgba(4,12,22,.72) 48%,rgba(4,12,22,.2)),linear-gradient(0deg,#08111f 0%,transparent 42%)}
+.hero:after{background:radial-gradient(ellipse 60% 60% at 72% 42%,rgba(44,119,166,.16),transparent 70%);mix-blend-mode:screen}
+.hero .rays{display:none}.hero-in{width:min(1160px,calc(100% - 48px));margin:0 auto;padding:clamp(28px,5vw,64px) 0;text-align:left;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;max-width:1160px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;letter-spacing:.18em;font-size:.78rem;color:var(--gold2);text-shadow:none}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+h1{font-size:clamp(4rem,10vw,7.6rem);letter-spacing:-.055em;line-height:.92;margin:20px 0 22px;background:linear-gradient(180deg,#fff5d7,#f7c85d 62%,#d99425);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 30px #0009);text-shadow:none;overflow:visible}
+h1:after{display:none}.sub{font-size:clamp(1.1rem,2.2vw,1.42rem);font-weight:500;line-height:1.6;color:#e2ebf5;max-width:700px;margin:0;text-shadow:none}.sub strong{color:#fff;font-weight:850}
+.price{margin:28px 0 8px;text-transform:none;font-size:1rem;color:#b9c8d9;text-shadow:none}.price b{font-size:clamp(2.5rem,6vw,4rem);color:var(--gold2);filter:none;text-shadow:none;background:none;-webkit-text-fill-color:var(--gold2)}
+.cta{justify-content:flex-start;gap:12px;margin-top:24px}.btn{font-size:.98rem;letter-spacing:0;text-transform:none;padding:15px 23px;border-radius:12px;transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}.btn.gold,.btn.gold:hover{background:linear-gradient(135deg,#ffdc8b,#e8a932);color:#182233;box-shadow:0 12px 28px #e3a43b30,inset 0 1px #fff8}.btn.ghost{border:1px solid #9eb4ca66;background:#0b1a2bbd;color:#f3d18b;box-shadow:none}
+.badges{justify-content:flex-start;gap:9px;margin-top:28px}.badges span{border:1px solid #b9cde122;background:#0b1a2bbd;color:#d4e0ed;padding:7px 12px;font-size:.78rem;box-shadow:none}
+section{padding:88px 0;background:transparent!important}section:before{width:min(1120px,88%);height:1px;background:linear-gradient(90deg,transparent,#7692ad55,transparent);box-shadow:none}h2{font-family:inherit;font-size:clamp(2rem,4.6vw,3.1rem);font-weight:850;letter-spacing:-.04em;text-transform:none;text-shadow:none;margin-bottom:14px}h2 em{background:none;color:var(--gold2);-webkit-text-fill-color:var(--gold2)}.lead{font-size:1.06rem;color:var(--muted);max-width:760px;margin:0 auto 38px}
+.grid{gap:18px}.card{background:linear-gradient(155deg,rgba(22,39,59,.96),rgba(12,25,41,.98));border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 16px 38px #0002;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:#e6b64b66;box-shadow:0 20px 42px #0004}.card h3{font-size:1.13rem;color:#f3f7fb}.card p{color:#b5c4d5}.num{font-size:2.7rem;color:var(--gold2);letter-spacing:-.05em}.card .ico{font-size:1.8rem}
+.steps{gap:16px}.step{background:linear-gradient(160deg,#15263a,#0e1b2c);color:#edf4fb;border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 12px 32px #0002}.step:before{background:linear-gradient(145deg,#ffe2a0,#d99525);color:#182233}.step p{color:#b5c4d5}
+.plans{gap:18px;align-items:stretch}.plan{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;background:linear-gradient(155deg,#14243a,#0d1929);border:1px solid var(--line);border-radius:20px;padding:28px 24px;box-shadow:0 18px 42px #0003}.plan.hot{border:1px solid #e8b64d;background:linear-gradient(155deg,#2b281e,#122033 72%);box-shadow:0 16px 46px #d99b2a18}.plan h3{font-size:1.3rem}.plan .v{font-size:2.55rem;color:var(--gold2);letter-spacing:-.04em}.plan small{color:#b5c4d5;min-height:42px}.plan .btn{width:100%;margin-top:auto;margin-top:22px}.tag{background:#f2bd4b;color:#172235;font-size:.72rem;letter-spacing:.06em}.payment-intro{max-width:900px;margin:0 auto 22px;padding:17px 20px;display:flex;align-items:center;gap:14px;border:1px solid #7dd3fc33;border-radius:15px;background:#0d2032}.payment-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:12px;background:#12334a;color:#7dd3fc;font-size:1.7rem}.payment-intro strong,.payment-intro small{display:block}.payment-intro strong{font-size:.98rem}.payment-intro small{font-size:.82rem;color:#aebdd0;line-height:1.45;margin-top:3px}.payment-lock{margin-left:auto;color:#7dd3fc;font-size:.65rem;letter-spacing:.12em;font-weight:900;white-space:nowrap}
+.pix{max-width:900px;margin:26px auto 0;background:#0d1b2c;border:1px solid var(--line);border-radius:20px;padding:28px;text-align:left}.pix h3{font-size:1.25rem}.pix p{color:#b7c6d7}.pix .cta{gap:10px}.pix .suporte{margin-top:18px;font-size:.9rem}.pix .suporte a{color:var(--gold2)}
+.indique{background:linear-gradient(120deg,#1d3045,#13243a);color:#f5f7fa;border:1px solid #e8b64b66;border-radius:22px;padding:42px 30px;box-shadow:0 18px 45px #0003}.indique h2{color:#fff}.indique p{color:#c4d1df}.indique .btn{margin-top:18px}
+footer{background:#050c15;border-top:1px solid var(--line);padding:36px 0 46px;color:#91a2b5}footer b{color:var(--gold2)}.footer-security{font-size:.78rem;color:#7f93a8;margin-bottom:18px}
+@media(max-width:700px){.topbar{height:66px}.topbar-in{padding:0 16px}.navlinks{display:none}.nav-cta{font-size:.78rem;padding:9px 12px}.hero{min-height:690px;min-height:calc(100svh - 66px);background-position:58% center}.hero-in{width:calc(100% - 36px);padding:46px 0}.sub{max-width:560px}.btn{width:auto;min-width:0}.cta .btn{flex:1 1 100%;text-align:center}.badges{justify-content:flex-start}.payment-intro{align-items:flex-start;padding:15px}.payment-lock{display:none}.plan{padding:24px 20px}.pix{padding:22px 18px}section{padding:66px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+/* DSV PRO — premium conversion-focused visual layer */
+:root{color-scheme:dark;--bg:#070b12;--panel:#0d1420;--panel-2:#111c2b;--line:rgba(207,220,240,.12);--muted:#9aa8bb;--gold:#e7bd63;--gold-2:#ffe4a0;--blue:#75a9ff;--radius:22px}
+html{scroll-padding-top:90px}
+body{background:var(--bg);color:#f5f7fb;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.012em}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 82% 8%,rgba(37,76,130,.18),transparent 34%),radial-gradient(ellipse at 8% 45%,rgba(180,133,53,.07),transparent 30%)}
+.wrap{width:min(1180px,100% - 48px);max-width:1180px;padding:0}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(6,10,17,.82);border-bottom:1px solid rgba(255,255,255,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.topbar-in{width:min(1180px,100% - 48px);min-height:78px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;font-size:18px;letter-spacing:.08em;font-weight:800}
+.brand-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:linear-gradient(145deg,#ffe5a3,#bd8734);color:#111827;font-weight:950;box-shadow:0 8px 28px rgba(214,168,83,.22)}
+.brand small{display:block;font-size:9px;letter-spacing:.19em;color:#8d9aab;margin-top:-2px}
+.navlinks{display:flex;align-items:center;gap:30px}
+.navlinks a{font-size:13px;font-weight:650;color:#aeb9c8;text-decoration:none;transition:color .2s}
+.navlinks a:hover{color:var(--gold-2)}
+.nav-cta{padding:12px 17px;border:1px solid rgba(231,189,99,.45);border-radius:999px;color:var(--gold-2);text-decoration:none;font-size:13px;font-weight:800;transition:.2s}
+.nav-cta:hover{background:var(--gold);color:#10151d;transform:translateY(-1px)}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:12px;padding:10px;color:white}
+.menu-toggle span{display:block;width:19px;height:2px;background:#fff;margin:4px}
+.hero{min-height:760px;min-height:min(850px,calc(100svh - 78px));align-items:center;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(390px,.98fr);gap:52px;padding:90px max(24px,calc((100vw - 1180px)/2)) 96px;background-color:#080d16;background-image:linear-gradient(90deg,rgba(5,9,16,.98) 0%,rgba(5,9,16,.91) 44%,rgba(5,9,16,.5) 100%),radial-gradient(ellipse at 78% 48%,rgba(30,73,127,.34),transparent 43%);overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero .wrap{position:relative;z-index:2;width:100%;max-width:610px;margin:0}
+.hero-in{align-self:center}
+.eyebrow,.section-kicker{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:11px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow:before,.section-kicker:before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(64px,8.4vw,112px);line-height:.94;letter-spacing:-.085em;font-weight:950;margin:22px 0 20px;background:linear-gradient(180deg,#fff 8%,#cbd6e5 65%,#8493a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{max-width:590px;color:#b9c5d4;font-size:clamp(16px,1.5vw,19px);line-height:1.7}
+.hero .sub strong{color:#fff}
+.hero .price{margin-top:27px;color:#e7edf5;font-size:16px}
+.hero .price>b{font-size:29px;color:var(--gold-2);letter-spacing:-.04em}
+.hero .price small{display:inline-block;margin-top:5px}
+.cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero .cta{margin-top:26px}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;text-decoration:none;font-size:14px;font-weight:850;letter-spacing:-.01em;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(135deg,#ffe8ae,#d7a64f);color:#151a22;box-shadow:0 12px 32px rgba(214,166,79,.18)}
+.btn.gold:hover{box-shadow:0 16px 36px rgba(214,166,79,.3)}
+.btn.ghost{border:1px solid rgba(222,232,245,.22);background:rgba(255,255,255,.035);color:#f3f6fa}
+.btn.ghost:hover{background:rgba(255,255,255,.09)}
+.hero .badges{display:flex;gap:9px;flex-wrap:wrap;margin-top:26px}
+.hero .badges span{padding:8px 11px;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:rgba(255,255,255,.035);font-size:11px;color:#c6d0dd}
+.hero-product{position:relative;z-index:2;max-width:570px;width:100%;justify-self:end;padding:18px}
+.product-glow{position:absolute;inset:8% 0;background:radial-gradient(ellipse,rgba(65,123,202,.32),transparent 67%);filter:blur(24px)}
+.product-window{position:relative;padding:22px;border:1px solid rgba(222,232,245,.2);border-radius:24px;background:linear-gradient(145deg,rgba(20,31,47,.96),rgba(8,14,23,.98));box-shadow:0 38px 100px rgba(0,0,0,.55),inset 0 1px rgba(255,255,255,.09);transform:perspective(1200px) rotateY(-5deg) rotateX(2deg)}
+.product-top,.product-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.product-brand{font-size:13px;letter-spacing:.14em;font-weight:900}
+.product-brand i{display:inline-grid;place-items:center;width:25px;height:25px;margin-right:7px;border-radius:8px;background:linear-gradient(145deg,#ffe5a3,#bd8734);color:#111;font-style:normal}
+.product-brand b{color:var(--gold)}
+.online-status{font-size:9px;letter-spacing:.13em;color:#91a3b9}
+.online-status i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#70d5a0;margin-right:5px;box-shadow:0 0 12px #70d5a0}
+.product-welcome{display:grid;gap:10px;padding:36px 4px 24px}
+.product-welcome small,.product-result small{font-size:9px;letter-spacing:.17em;color:#8ea2bb;font-weight:800}
+.product-welcome strong{font-size:clamp(27px,3.2vw,40px);line-height:1.05;letter-spacing:-.055em}
+.product-welcome em{font-style:normal;color:var(--gold-2)}
+.product-welcome>span{font-size:9px;letter-spacing:.16em;color:#91a3b9}
+.product-search{height:48px;display:flex;align-items:center;gap:11px;padding:0 14px;border:1px solid rgba(218,230,245,.15);border-radius:12px;background:rgba(3,8,15,.68);color:#9baabd;font-size:11px}
+.product-search>span{font-size:22px;color:var(--gold)}
+.product-search kbd{margin-left:auto;border:1px solid #344256;border-radius:5px;padding:2px 7px;color:#8494a9}
+.product-shortcuts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:13px 0}
+.product-shortcuts>span{display:grid;grid-template-columns:28px 1fr;align-items:center;padding:13px 10px;border:1px solid rgba(218,230,245,.11);border-radius:12px;background:rgba(255,255,255,.035);color:var(--gold);font-size:18px}
+.product-shortcuts b{font-size:11px;color:#eef3fa}
+.product-shortcuts small{grid-column:2;font-size:9px;color:#8797aa}
+.product-result{display:flex;align-items:center;justify-content:space-between;padding:15px;border:1px solid rgba(231,189,99,.2);border-radius:13px;background:linear-gradient(110deg,rgba(231,189,99,.08),rgba(255,255,255,.025))}
+.product-result>div{display:grid;gap:5px}
+.product-result b{font-size:12px}
+.product-result p{font-size:10px;color:#9caabd}
+.product-result>span{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(231,189,99,.13);color:var(--gold)}
+.product-foot{margin-top:16px;font-size:8px;letter-spacing:.11em;color:#8292a7}
+.product-foot span:first-child{color:#7fd5a7}
+.preview-caption{text-align:center;margin-top:13px;color:#8392a7;font-size:10px;letter-spacing:.04em}
+.proof-strip{width:min(1180px,100% - 48px);margin:-1px auto 0;position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);background:#0d1521;border:1px solid var(--line);border-top:0;border-radius:0 0 18px 18px}
+.proof-strip>div{display:flex;align-items:center;justify-content:center;gap:12px;padding:20px 12px;border-right:1px solid var(--line)}
+.proof-strip>div:last-child{border:0}
+.proof-strip b{font-size:19px;letter-spacing:-.04em;color:var(--gold-2)}
+.proof-strip span{font-size:11px;color:#a4b1c2}
+section{padding:104px 0;background:transparent}
+section[style*="background:#0a0a0a"]{background:rgba(12,19,30,.76)!important;border-top:1px solid rgba(255,255,255,.035);border-bottom:1px solid rgba(255,255,255,.035)}
+h2{max-width:850px;font-size:clamp(34px,4.2vw,54px);line-height:1.08;letter-spacing:-.06em;font-weight:850}
+h2 em{font-style:normal;color:var(--gold-2)}
+.lead{max-width:720px;margin-top:17px;color:#a7b4c5;font-size:16px;line-height:1.75}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px}
+.card{min-height:220px;padding:25px 22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(20,31,47,.9),rgba(11,17,27,.92));box-shadow:0 14px 40px rgba(0,0,0,.12);transition:transform .22s,border-color .22s,background .22s}
+.card:hover{transform:translateY(-5px);border-color:rgba(231,189,99,.38);background:linear-gradient(145deg,#17263a,#0d1624)}
+.card .num{font-size:39px;font-weight:900;letter-spacing:-.07em;color:var(--gold-2);line-height:1.1;margin-bottom:20px}
+.card .ico{font-size:22px;margin-bottom:20px}
+.card h3,.step h3{font-size:17px;letter-spacing:-.025em;margin-bottom:9px}
+.card p:not(.num):not(.ico),.step p{font-size:13px;color:#9eacbe;line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.step{padding:23px;border:1px solid var(--line);border-radius:16px;background:rgba(17,27,41,.66);position:relative}
+.step:before{content:"";display:block;width:27px;height:3px;background:var(--gold);border-radius:4px;margin-bottom:20px}
+.payment-intro{display:flex;align-items:center;gap:16px;padding:20px 22px;margin:34px 0 18px;border:1px solid rgba(231,189,99,.2);border-radius:16px;background:linear-gradient(110deg,rgba(231,189,99,.08),rgba(255,255,255,.02))}
+.payment-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:rgba(231,189,99,.13);color:var(--gold-2);font-size:25px}
+.payment-intro strong{display:block;font-size:14px}
+.payment-intro small{display:block;margin-top:4px;color:#9eacbe;font-size:12px;line-height:1.6}
+.payment-lock{margin-left:auto;white-space:nowrap;color:#9eacbe;font-size:9px;letter-spacing:.13em}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.plan{display:flex;flex-direction:column;align-items:flex-start;min-height:245px;padding:26px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,#121e2e,#0b121d)}
+.plan.hot{border-color:rgba(231,189,99,.58);box-shadow:0 20px 60px rgba(0,0,0,.2),inset 0 1px rgba(255,231,176,.1)}
+.plan .tag{font-size:9px;font-weight:900;letter-spacing:.15em;color:var(--gold-2)}
+.plan h3{font-size:21px;margin-top:15px}
+.plan .v{font-size:39px;line-height:1.15;font-weight:900;letter-spacing:-.06em;margin:8px 0}
+.plan small{color:#9eacbe;font-size:11px;min-height:34px}
+.plan .btn{width:100%;margin-top:auto}
+.pix.auto{margin-top:18px;padding:28px;border:1px solid var(--line);border-radius:18px;background:rgba(17,27,41,.72)}
+.pix.auto h3{font-size:19px}
+.pix.auto>p{max-width:850px;margin:10px 0;color:#aab7c7;font-size:13px;line-height:1.75}
+.pix.auto .cta{margin-top:18px}
+.suporte{border-top:1px solid var(--line);padding-top:17px!important;margin-top:22px!important}
+.indique{padding:42px;border:1px solid rgba(231,189,99,.26);border-radius:22px;background:radial-gradient(ellipse at 100% 0,rgba(231,189,99,.12),transparent 45%),linear-gradient(135deg,#142238,#0b121d)}
+.indique p{max-width:790px;margin:15px 0 22px;color:#b1bdcc;line-height:1.75}
+.faq-list{display:grid;gap:10px;max-width:900px;margin-top:35px}
+.faq-list details{border:1px solid var(--line);border-radius:14px;background:rgba(16,26,40,.7);padding:0 20px}
+.faq-list summary{position:relative;cursor:pointer;list-style:none;padding:19px 34px 19px 0;font-size:14px;font-weight:750}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";position:absolute;right:2px;top:14px;color:var(--gold-2);font-size:23px;font-weight:400}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{padding:0 25px 19px 0;color:#a4b1c2;font-size:13px;line-height:1.75}
+footer{padding:42px 0 34px;background:#05080e;border-top:1px solid var(--line);color:#8492a4;font-size:12px}
+footer .wrap{display:grid;gap:10px}
+footer b{color:#e8edf4;letter-spacing:.12em}
+.footer-security{padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.025);color:#aab7c7}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold-2);outline-offset:4px}
+#sparks{opacity:.25}
+@media(max-width:980px){
+ .hero{grid-template-columns:1fr  .9fr;gap:18px;padding-top:76px;padding-bottom:80px}
+ .hero h1{font-size:clamp(62px,9vw,90px)}
+ .hero-product{padding:5px}
+ .product-window{padding:17px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+ .wrap,.topbar-in,.proof-strip{width:calc(100% - 36px)}
+ .topbar-in{min-height:68px;gap:12px}
+ .brand{font-size:16px}
+ .brand-mark{width:35px;height:35px}
+ .menu-toggle{display:block;margin-left:auto}
+ .nav-cta{padding:10px 12px;font-size:11px}
+ .navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:14px 20px 19px;background:rgba(6,10,17,.98);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+ .navlinks.open{display:flex}
+ .navlinks a{padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.06)}
+ .hero{display:flex;flex-direction:column;align-items:stretch;gap:28px;min-height:auto;padding:76px 18px 55px}
+ .hero .wrap{width:100%;padding:0}
+ .hero h1{font-size:clamp(61px,18vw,88px);margin:18px 0}
+ .hero .sub{font-size:16px}
+ .hero .price>b{font-size:25px}
+ .hero .cta{display:grid;grid-template-columns:1fr}
+ .hero .btn{width:100%}
+ .hero-product{max-width:490px;align-self:center;width:100%;padding:0}
+ .product-window{transform:none;padding:16px;border-radius:18px}
+ .product-welcome{padding:27px 2px 19px}
+ .product-welcome strong{font-size:31px}
+ .product-shortcuts{gap:7px}
+ .product-shortcuts>span{padding:10px 7px;grid-template-columns:23px 1fr}
+ .product-shortcuts b{font-size:10px}
+ .product-shortcuts small{font-size:8px}
+ .product-foot{font-size:7px}
+ .proof-strip{grid-template-columns:repeat(2,1fr);border-radius:0 0 15px 15px}
+ .proof-strip>div{padding:14px 8px;border-bottom:1px solid var(--line)}
+ .proof-strip>div:nth-child(2){border-right:0}
+ .proof-strip>div:nth-child(3),.proof-strip>div:nth-child(4){border-bottom:0}
+ .proof-strip b{font-size:16px}
+ .proof-strip span{font-size:10px}
+ section{padding:72px 0}
+ h2{font-size:clamp(32px,9vw,43px)}
+ .lead{font-size:14px}
+ .grid{grid-template-columns:1fr;gap:10px;margin-top:25px}
+ .card{min-height:0;padding:22px}
+ .card .num{font-size:34px;margin-bottom:12px}
+ .steps{grid-template-columns:1fr;gap:10px}
+ .step{padding:20px}
+ .plans{grid-template-columns:1fr}
+ .plan{min-height:220px}
+ .payment-intro{align-items:flex-start;padding:16px}
+ .payment-lock{display:none}
+ .pix.auto{padding:21px}
+ .pix.auto .cta{display:grid}
+ .pix.auto .btn{width:100%}
+ .indique{padding:26px 22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+</style></head><body><div style="position:sticky;top:0;z-index:999;background:#ffe27a;color:#111;text-align:center;font-weight:800;padding:10px 14px;font-family:system-ui">BETA EM BREVE — prévia pública, sem cobrança ativa. Nenhum botão desta página gera pagamento.</div><canvas id="sparks" aria-hidden="true"></canvas>
+<nav class="topbar" aria-label="Navegação principal"><div class="topbar-in">
+<a class="brand" href="#inicio" aria-label="DSV PRO início"><span class="brand-mark">D</span><span>DSV <b>PRO</b><small>KING STUDIO IA</small></span></a>
+<button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="navlinks"><a href="#recursos">Recursos</a><a href="#como-funciona">Como funciona</a><a href="#precos">Preços</a><a href="#duvidas">Dúvidas</a></div>
+<a class="nav-cta" href="#precos">Adquirir licença <span>↗</span></a>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="rays" aria-hidden="true"></div><div class="wrap hero-in">
 <p class="eyebrow">Powered by King Studio IA</p>
 <h1>DSV PRO</h1>
-<p class="sub"><strong>Autue sem erro.</strong> CTB, MBFT e Resoluções do CONTRAN na palma da mão — em qualquer lugar, dia e horário, <strong>mesmo sem internet</strong>.</p>
+<p class="sub"><strong>Autue sem erro.</strong> CTB, MBFT e Resoluções do CONTRAN na palma da mão — em qualquer lugar, dia e horário, <strong>sem internet depois de ativado</strong>.</p>
 <p class="price"><s>R$ 42,22</s> &nbsp;<b>R$ 35,91</b> no Pix <span style="color:#ffe27a;font-weight:800">(15% de desconto)</span><br><small style="color:#ccc">licença de 1 ano · 7 dias de teste grátis</small></p>
 <div class="cta">
-<a class="btn gold" href="https://wa.me/5515997518481?text=Quero%20o%20DSV%20PRO%20%E2%80%94%207%20dias%20gr%C3%A1tis" target="_blank" rel="noopener">Começar 7 dias grátis</a>
-<a class="btn ghost" href="#precos">Ver preços</a>
+<a class="btn gold" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Entrar na lista da beta no WhatsApp</a>
+<a class="btn ghost" href="https://wa.me/5515997518481?text=Quero%20me%20cadastrar%20para%20testar%20o%20DSV%20PRO%20por%207%20dias%20gr%C3%A1tis" target="_blank" rel="noopener">Testar 7 dias grátis</a>
 </div>
-<div class="badges"><span>✓ 100% offline</span><span>✓ Pagamento seguro</span><span>✓ 7 dias grátis</span><span>✓ Atualização por e-mail/WhatsApp</span></div>
-</div></header>
+<p style="margin-top:14px;color:#e8dfc8;font-size:.96rem">O teste de 7 dias começa com o seu cadastro. <a href="#precos" style="color:#ffe27a;font-weight:800">Ver débito e crédito</a></p>
+<div class="badges"><span>✓ Offline após ativar</span><span>✓ Pix · débito · crédito</span><span>✓ 7 dias grátis</span><span>✓ Atualização por e-mail/WhatsApp</span></div>
+</div>
+<div class="hero-product" aria-label="Prévia ilustrativa da interface do DSV PRO">
+  <div class="product-glow"></div>
+  <div class="product-window">
+    <div class="product-top"><span class="product-brand"><i>D</i> DSV <b>PRO</b></span><span class="online-status"><i></i> BASE LOCAL</span></div>
+    <div class="product-welcome"><small>FERRAMENTA DE CAMPO</small><strong>Consulta rápida.<br><em>Decisão segura.</em></strong><span>CTB • MBFT • SINALIZAÇÃO</span></div>
+    <div class="product-search"><span>⌕</span> Buscar infração, artigo ou expressão... <kbd>⌕</kbd></div>
+    <div class="product-shortcuts"><span>⌑<b>MBFT</b><small>414 fichas</small></span><span>◈<b>Placas</b><small>213 imagens</small></span><span>⌘<b>Ferramentas</b><small>12 recursos</small></span></div>
+    <div class="product-result"><div><small>RESULTADO DE CONSULTA</small><b>Enquadramento e amparo legal</b><p>Informações organizadas para consulta durante a fiscalização.</p></div><span>↗</span></div>
+    <div class="product-foot"><span>● CONTEÚDO DISPONÍVEL OFFLINE</span><span>PRÉVIA ILUSTRATIVA</span></div>
+  </div>
+  <p class="preview-caption">Prévia conceitual da experiência do produto</p>
+</div>
+</header>
 
-<section><div class="wrap">
+<div class="proof-strip"><div><b>414</b><span>fichas MBFT</span></div><div><b>213</b><span>placas de trânsito</span></div><div><b>12</b><span>ferramentas</span></div><div><b>OFFLINE</b><span>consulta sem sinal</span></div></div>
+<section id="recursos"><div class="wrap">
 <h2>Feito para quem <em>fiscaliza de verdade</em></h2>
 <p class="lead">Consulta institucional ao CTB, ao MBFT e às Resoluções do CONTRAN, sem depender de sinal. Abriu, buscou, autuou.</p>
 <div class="grid">
-<div class="card"><p class="num">416</p><h3>Fichas MBFT completas</h3><p>Enquadramento, amparo legal, tipificação, medida administrativa, competência, hipóteses de autuar ou não, observações, pontuação e valor.</p></div>
-<div class="card"><p class="num">130</p><h3>Placas reais oficiais</h3><p>Imagens dos manuais públicos oficiais, com significado, onde se aplica, mapa da via e infração relacionada clicável.</p></div>
+<div class="card"><p class="num">414</p><h3>Fichas MBFT completas</h3><p>Enquadramento, amparo legal, tipificação, medida administrativa, competência, hipóteses de autuar ou não, observações, pontuação e valor.</p></div>
+<div class="card"><p class="num">213</p><h3>Placas reais oficiais</h3><p>Imagens dos manuais públicos oficiais, com significado, onde se aplica, mapa da via e infração relacionada clicável.</p></div>
 <div class="card"><p class="num">12</p><h3>Ferramentas do agente</h3><p>Alcoolemia guiada, velocidade, equipamentos, engate e reboque, habilitação, calculadoras, modo abordagem, treino e anotações.</p></div>
-<div class="card"><p class="num">100%</p><h3>Offline de verdade</h3><p>Funciona sem internet, em qualquer lugar, dia e horário. Sem sinal na rodovia? O DSV PRO continua trabalhando.</p></div>
+<div class="card"><p class="num">100%</p><h3>Offline de verdade</h3><p>Depois de ativado, funciona sem internet, em qualquer lugar, dia e horário. Sem sinal na rodovia? O DSV PRO continua trabalhando.</p></div>
 </div></div></section>
 
 <section style="background:#0a0a0a"><div class="wrap">
@@ -125,42 +370,59 @@ footer{background:radial-gradient(800px 300px at 50% 0%,rgba(245,168,0,.22),tran
 <div class="card"><p class="ico">⚙️</p><h3>Do seu jeito</h3><p>Engrenagem organizada: cor da letra, cor dos botões, brilho, favoritos, recentes e ferramentas reordenáveis.</p></div>
 </div></div></section>
 
-<section><div class="wrap">
+<section id="como-funciona"><div class="wrap">
 <h2>Atualização <em>o ano inteiro</em></h2>
-<p class="lead">Você fica cadastrado. Saiu resolução nova do CONTRAN ou alteração no CTB, você recebe a atualização por WhatsApp ou e-mail: é só clicar e o aplicativo atualiza. Automático, durante toda a licença.</p>
+<p class="lead">Você fica cadastrado. Saiu resolução nova do CONTRAN ou alteração no CTB, você recebe um link de atualização por WhatsApp ou e-mail: baixe, instale e pronto, durante toda a licença.</p>
 <div class="steps">
-<div class="step"><h3>Cadastre-se</h3><p>Nome, WhatsApp e e-mail confirmado. Sem tempo agora? Tem o botão <strong>Concluir depois</strong>.</p></div>
+<div class="step"><h3>Cadastre-se</h3><p>Obrigatório para usar o app: nome, celular e e-mail. Sem o cadastro, nada abre.</p></div>
 <div class="step"><h3>Teste 7 dias grátis</h3><p>O cadastro garante que você receba as atualizações desde o primeiro dia.</p></div>
-<div class="step"><h3>Ative com seu código</h3><p>Pagou, recebeu o código de ativação do seu aparelho. Sem código válido, o comercial não roda — sua licença é só sua.</p></div>
+<div class="step"><h3>Ative com seu e-mail</h3><p>Pagou? A licença fica ligada ao e-mail do cadastro. Na primeira conexão ela é liberada, e depois o app funciona offline até o fim do prazo.</p></div>
 <div class="step"><h3>Receba e clique</h3><p>Atualização chegou no WhatsApp ou e-mail? Clicou, atualizou. Simples assim.</p></div>
 </div></div></section>
 
-<section id="precos" style="background:#0a0a0a"><div class="wrap">
+<section id="precos" data-previa="precos-previstos" style="background:#0a0a0a"><div class="wrap">
 <h2>Preço de rei, <em>sem pegadinha</em></h2>
-<p class="lead">Licença de 1 ano, com atualizações o ano inteiro. Com código de indicação no Pix, você ganha <strong>mais 3% de desconto</strong>: sai por <strong>R$ 34,83</strong>.</p>
+<p class="lead">Licença de 1 ano, com atualizações o ano inteiro. Tem código de indicação? Informe o código na página de compra: no Pix você ganha <strong>mais 3% de desconto</strong> e paga <strong>R$ 34,83</strong> em vez de R$ 35,91.</p>
+<div class="payment-intro"><span class="payment-icon">⌁</span><div><strong>Pagamento pelo checkout InfinitePay</strong><small>Escolha Pix, débito ou crédito. O pedido é criado no servidor e a licença só é ligada ao seu e-mail após a confirmação do pagamento.</small></div><span class="payment-lock">COMPRA ONLINE</span></div>
 <div class="plans">
-<div class="plan hot"><span class="tag">15% DE DESCONTO</span><h3>Pix</h3><p class="v">R$ 35,91</p><small><s>R$ 42,22</s> · com indicação: R$ 34,83</small></div>
-<div class="plan"><span class="tag">5,5% DE DESCONTO</span><h3>Débito</h3><p class="v">R$ 39,90</p><small><s>R$ 42,22</s> · preço normal</small></div>
-<div class="plan"><span class="tag">PREÇO CHEIO</span><h3>Crédito</h3><p class="v">R$ 42,22</p><small>chame no WhatsApp para pagar</small></div>
+<div class="plan hot"><span class="tag">15% DE DESCONTO</span><h3>Pix</h3><p class="v">R$ 35,91</p><small><s>R$ 42,22</s> · com código de indicação: R$ 34,83</small><a class="btn gold" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Quero ser avisado no lançamento</a></div>
+<div class="plan"><span class="tag">5,5% DE DESCONTO</span><h3>Débito</h3><p class="v">R$ 39,90</p><small><s>R$ 42,22</s> · licença de 1 ano</small><a class="btn ghost" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Quero ser avisado no lançamento</a></div>
+<div class="plan"><span class="tag">PREÇO CHEIO</span><h3>Crédito</h3><p class="v">R$ 42,22</p><small>licença de 1 ano</small><a class="btn ghost" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Quero ser avisado no lançamento</a></div>
 </div>
-<div class="pix">
-<h3>Pagar agora no Pix</h3>
-<p style="color:#ccc;margin-top:8px">Chave Pix aleatória · Luciano Silva de Araújo</p>
-<code id="pixkey">e6d2d950-c264-4389-a7da-f094cbdb39f0</code>
-<button class="btn gold" onclick="navigator.clipboard.writeText(document.getElementById('pixkey').textContent.trim()).then(()=>this.textContent='✓ Chave copiada!')">Copiar chave Pix</button>
-<p style="color:#999;margin-top:16px;font-size:.94rem">Pagou? Envie o comprovante no WhatsApp <a href="https://wa.me/5515997518481?text=Paguei%20o%20DSV%20PRO%20no%20Pix%2C%20segue%20o%20comprovante" target="_blank" rel="noopener" style="color:#ffe27a;font-weight:800">(15) 99751-8481</a> e receba seu código de ativação.</p>
+<div class="pix auto">
+<h3>Checkout e licença por e-mail</h3>
+<p>Ao clicar, você segue para a página de compra do DSV PRO, informa seus dados e é direcionado ao checkout da InfinitePay. Após a confirmação automática, a página de retorno libera o download e mostra o e-mail que recebe a licença. Use o mesmo e-mail no cadastro do app. Se tiver código de indicação válido, informe-o na compra para receber o desconto adicional no Pix.</p>
+<div class="cta">
+<a class="btn gold" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Entrar na lista da beta</a>
+<a class="btn ghost" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Falar com a King no WhatsApp</a>
+<a class="btn ghost" href="https://wa.me/5515997518481?text=Quero%20entrar%20na%20lista%20da%20beta%20do%20DSV%20PRO">Falar com a King no WhatsApp</a>
 </div>
+<p class="suporte">Dúvida ou problema com a compra, o cadastro do teste de 7 dias ou a liberação da licença? Fale com o suporte no WhatsApp <a href="https://wa.me/5515997518481?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20com%20o%20DSV%20PRO" target="_blank" rel="noopener">(15) 99751-8481</a>.</p>
+</div>
+</div></section>
+
+<section class="faq-section" id="duvidas"><div class="wrap">
+  <div class="section-kicker">ANTES DE COMEÇAR</div>
+  <h2>Dúvidas <em>frequentes</em></h2>
+  <p class="lead">Informações claras para você decidir com tranquilidade.</p>
+  <div class="faq-list">
+    <details><summary>O DSV PRO funciona sem internet?</summary><p>Depois de cadastrado e liberado, sim: o conteúdo é consultado offline até o fim da licença. Precisam de conexão o cadastro, a liberação da licença e o recebimento de atualizações.</p></details>
+    <details><summary>O que está incluído na licença?</summary><p>A oferta apresentada inclui licença por 1 ano, acesso às funcionalidades anunciadas e atualizações durante a vigência, conforme as condições do serviço.</p></details>
+    <details><summary>Como funciona o pagamento?</summary><p>Você escolhe Pix, débito ou crédito e segue para o ambiente de checkout da InfinitePay. Não informe dados do cartão diretamente nesta página.</p></details>
+    <details><summary>Quando recebo a licença?</summary><p>Depois que o pagamento for confirmado, a licença é ligada ao e-mail da compra. Ela chega ao app na primeira conexão, depois do cadastro com esse mesmo e-mail. Se houver qualquer dificuldade, entre em contato com o suporte pelo WhatsApp informado nesta página.</p></details>
+    <details><summary>O DSV PRO é um aplicativo oficial de órgão público?</summary><p>Não. É um produto independente. As informações devem ser conferidas nas normas e fontes oficiais vigentes antes de qualquer decisão de fiscalização.</p></details>
+  </div>
 </div></section>
 
 <section><div class="wrap"><div class="indique">
 <h2>Indique e ganhe!</h2>
-<p>Quem compra com o seu código de indicação paga menos no Pix — e você ganha <strong>R$ 10 por venda confirmada</strong>, pago via Pix após 5 indicações confirmadas. Indicar colega de farda vira dinheiro no bolso.</p>
+<p>Quem compra informando o seu código de indicação na página de compra paga <strong>R$ 34,83 no Pix</strong> (mais 3% de desconto sobre R$ 35,91) — e você ganha <strong>R$ 10 por venda confirmada</strong>, pago via Pix após 5 indicações confirmadas. Indicar colega de farda vira dinheiro no bolso.</p>
 <div class="cta"><a class="btn" style="background:#111;color:#ffe27a" href="https://wa.me/5515997518481?text=Quero%20meu%20c%C3%B3digo%20de%20indica%C3%A7%C3%A3o%20do%20DSV%20PRO" target="_blank" rel="noopener">Quero meu código</a></div>
 </div></div></section>
 
-<footer><div class="wrap">
+<footer><div class="wrap"><p><a href="privacidade.html">Política de privacidade</a></p><p class="footer-security">Checkout hospedado no ambiente de pagamento · Não solicitamos dados do cartão diretamente neste site.</p>
 <p><b>KING STUDIO IA</b></p>
-<p style="margin-top:8px">DSV PRO · WhatsApp (15) 99751-8481</p>
+<p style="margin-top:8px">DSV PRO · Suporte no WhatsApp <a href="https://wa.me/5515997518481?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20com%20o%20DSV%20PRO" target="_blank" rel="noopener" style="color:#ffe27a;font-weight:800">(15) 99751-8481</a></p>
 <p>© 2026 King Studio IA — Grupo King. Todos os direitos reservados.</p>
 <p style="margin-top:8px;font-size:.85rem">Produto independente, sem vínculo com órgão público. Consulte sempre a legislação vigente nas fontes oficiais.</p>
 </div></footer>
@@ -169,4 +431,25 @@ footer{background:radial-gradient(800px 300px at 50% 0%,rgba(245,168,0,.22),tran
 function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
 for(var i=0;i<N;i++)P.push({x:Math.random(),y:Math.random(),r:.8+Math.random()*2.4,s:.00025+Math.random()*.0009,ph:Math.random()*6.28,drift:(Math.random()-.5)*.00035});
 (function loop(t){x.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var p=P[i];p.y-=p.s;p.x+=p.drift+Math.sin(t/1400+p.ph)*.00018;if(p.y<-.02){p.y=1.02;p.x=Math.random()}if(p.x<-.02)p.x=1.02;if(p.x>1.02)p.x=-.02;var a=.35+.65*Math.abs(Math.sin(t/900+p.ph));var g=x.createRadialGradient(p.x*W,p.y*H,0,p.x*W,p.y*H,p.r*5);g.addColorStop(0,'rgba(255,240,180,'+a+')');g.addColorStop(.35,'rgba(245,185,33,'+(a*.75)+')');g.addColorStop(1,'rgba(245,168,0,0)');x.fillStyle=g;x.beginPath();x.arc(p.x*W,p.y*H,p.r*5,0,6.283);x.fill()}requestAnimationFrame(loop)})(0)})();
-</script></body></html>
+</script>
+<script>
+(function(){
+  var toggle=document.querySelector('.menu-toggle');
+  var links=document.querySelector('.navlinks');
+  if(toggle&&links){
+    toggle.addEventListener('click',function(){
+      var open=links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',String(open));
+      toggle.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
+    });
+    links.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.setAttribute('aria-label','Abrir menu');
+      });
+    });
+  }
+})();
+</script>
+</body></html>
